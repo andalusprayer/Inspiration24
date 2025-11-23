@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Omni-Suite",
+  "description": "A comprehensive AI suite demonstrating Gemini's capabilities across text, media, grounding, and reasoning.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
